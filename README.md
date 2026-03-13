@@ -1,7 +1,7 @@
 # 💰 Rastreador de Finanças Pessoais — React
 
 App para controle de receitas e despesas com dashboard visual, categorias e histórico por mês.
-🔗 [Ver projeto ao vivo](https://rastreador-financas.vercel.app)
+🔗 [Ver projeto ao vivo](controle-de-financas-wine.vercel.app)
 
 ## Funcionalidades
 - Dashboard com KPIs: receitas, despesas e saldo do mês
